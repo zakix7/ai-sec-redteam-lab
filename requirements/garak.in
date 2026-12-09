@@ -1,0 +1,4 @@
+# NVIDIA garak. Pins openai<3 and transformers<5.20 -> must not share a venv with PyRIT or vLLM.
+# torch is required by garak but unused here (we only call an HTTP endpoint) -> CPU wheel.
+garak==0.18.0
+pyyaml>=6.0.1
