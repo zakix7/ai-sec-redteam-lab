@@ -1,5 +1,0 @@
-# vLLM serving venv. torch is pinned by vLLM itself (0.35.0 -> torch==2.14.0).
-# scripts/setup_env.sh picks the version from the NVIDIA driver:
-#   driver >= R580 (CUDA 13)  -> vllm==0.35.0, torch backend cu130
-#   older driver   (CUDA 12)  -> vllm==0.32.0 (last CUDA 12.9 build), torch backend cu129
-vllm==${VLLM_VERSION}
